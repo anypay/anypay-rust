@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
   <a href="https://crates.io/crates/anypay"><img src="https://img.shields.io/crates/v/anypay?style=for-the-badge" alt="crates.io" /></a>
-  <a href="https://github.com/anypay/anypay-rust"><img src="https://img.shields.io/github/languages/top/anypay/anypay-rust?style=for-the-badge&color=00AB55&labelColor=161C24" alt="Rust" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-view%20license-00AB55?style=for-the-badge&labelColor=161C24" alt="License" /></a>
+  <a href="https://github.com/anypay/anypay-rust"><img src="https://img.shields.io/github/languages/top/anypay/anypay-rust?style=for-the-badge&color=0077C0&labelColor=161616" alt="Rust" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-view%20license-0077C0?style=for-the-badge&labelColor=161616" alt="License" /></a>
 </p>
 
 <p align="center">
@@ -275,6 +275,6 @@ The repository contains a `LICENSE` file. Please refer to [LICENSE](LICENSE) for
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
